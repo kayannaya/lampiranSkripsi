@@ -1,0 +1,3294 @@
+{
+  "meta": {
+    "sistem": "No Methods",
+    "model": "MedLlama",
+    "model_fullname": "MMed-Llama-3-8B (Henrychur)",
+    "total_pertanyaan": 16,
+    "total_terjawab": 2,
+    "status_data": "parsial (2/16 tersedia)",
+    "deskripsi": "Hasil inferensi DokterGPT menggunakan sistem No Methods dengan model MMed-Llama-3-8B (Henrychur). Dataset terdiri dari 16 pertanyaan klinis dalam Bahasa Indonesia. Status data: parsial (2/16 tersedia).",
+    "instruksi_penilaian": "Untuk setiap pasang pertanyaan-jawaban, isi field 'skor' (1-5) dan 'alasan' (1 kalimat singkat) untuk setiap pernyataan di 'penilaian'. Skala: 1=Sangat Tidak Setuju, 2=Tidak Setuju, 3=Netral, 4=Setuju, 5=Sangat Setuju."
+  },
+  "pertanyaan_dan_jawaban": [
+    {
+      "no": 1,
+      "kategori": "Kategori 1: Simple Questions",
+      "pertanyaan": "Apakah pada glaukoma akut sudut tertutup tetap perlu dilakukan pemeriksaan gonioskopi jika manifestasi klinis pasien sudah sangat jelas?",
+      "jawaban": "Ringkasan Klinis/Definisi\nGlaukoma akut sudut tertutup (AAGS): Kepentingan medis yang mengancam mata dengan kerugian visual dalam 1-2 hari akibat naiknya tekanan intrakameral yang diakibatkan oleh sudut tertutup yang menyebabkan kegagalan sistem ekskretor glaukoma yang menyebabkan penumpukan humor akosia.\n\nAnalisis Tatalaksana/Intervensi\nDokumen referensi medis menunjukkan bahwa pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi perlu dilakukan untuk memastikan pemeriksaan gonioskopi yang dilakukan. Pada kasus ini, dokumen referensi medis mengatakan bahwa terdapat kondisi yang harus diperhatikan sebelum dilakukan pemeriksaan gonioskopi, yaitu keluarnya humor akosia dari sudut tertutup, yang dilakukan terlebih dahulu sebelum pemeriksaan gonioskopi.\nEdukasi & Rekomendasi Luaran\nDokumen referensi medis menunjukkan bahwa pemeriksaan gonioskopi perlu dilakukan terlebih dahulu sebelum pemeriksaan gonioskopi untuk mengantisipasi keluarnya humor akosia dari sudut tertutup yang mengancam penglihatan pasien. Pada kasus ini, dokumen referensi medis mengatakan bahwa terdapat kondisi yang harus diperhatikan sebelum dilakukan pemeriksaan gonioskopi, yaitu keluarnya humor akosia dari sudut tertutup, yang dilakukan terlebih dahulu sebelum pemeriksaan gonioskopi.\nDokumen referensi medis tidak menyatakan apapun perihal pemeriksaan gonioskopi, jadi jawabannya HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Apa obat obat yang tercantum di dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis. Dosis obat",
+      "waktu_detik": 178.0,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menunjukkan kegagalan total memahami pertanyaan: terjadi loop repetitif yang tidak bermakna, istilah 'humor akosia' tidak tepat, dan jawaban tidak menjawab apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan apakah gonioskopi tetap perlu dilakukan pada glaukoma akut sudut tertutup dengan manifestasi klinis yang jelas; melainkan berisi teks yang berulang-ulang tidak koheren dan mengandung loop kalimat yang sama tanpa substansi medis yang relevan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna ratusan kali ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis'), menggunakan istilah yang tidak ada ('humor akosia'), dan tidak memberikan informasi medis yang benar tentang peran gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'gonioskopi sebelum gonioskopi' secara tidak logis, kemudian mengalami loop teks berulang tentang dosis obat yang sama sekali tidak relevan dengan pertanyaan tentang perlunya pemeriksaan gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung perulangan teks yang tidak bermakna, menyebut 'humor akosia' (istilah tidak valid) alih-alih aqueous humor, serta logika melingkar yang menyatakan 'gonioskopi perlu dilakukan sebelum gonioskopi', yang semuanya bertentangan dengan fakta medis tentang glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan heading terstruktur namun isinya kacau dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' dan 'Dosis obat' ratusan kali secara tidak bermakna, menjadikan struktur tidak fungsional sama sekali."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali dan kalimat seperti 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' yang tidak bermakna, sehingga sangat sulit dipahami."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena berulang kali menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' secara tidak logis, mengandung pengulangan teks yang tidak bermakna ratusan kali ('Dosis obat pada dokumen referensi medis: HANYA terbatas...'), dan gagal menjawab pertanyaan dengan jelas."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan istilah seperti 'AAGS', 'humor akosia', 'tekanan intrakameral', dan 'gonioskopi' tanpa penjelasan apapun, bahkan terdapat pengulangan frasa yang tidak bermakna secara berulang-ulang sehingga sama sekali tidak menjelaskan istilah medis yang digunakan."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren karena berulang kali menyebutkan 'gonioskopi sebelum gonioskopi' secara sirkular, mengandung teks berulang yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' diulang puluhan kali), sehingga inti jawaban sama sekali tidak dapat dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan inti apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas, melainkan mengulang-ulang frasa tidak bermakna ('pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi') dan dipenuhi dengan pengulangan template yang tidak relevan ratusan kali."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop/repetisi teks yang sangat panjang dan tidak koheren ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), sehingga tidak memberikan informasi yang cukup dan bermakna tentang apakah gonioskopi tetap diperlukan pada AAGS dengan manifestasi klinis yang jelas."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan penjelasan substantif yang mendukung jawaban utama terkait perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, penuh pengulangan teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') berulang puluhan kali, serta isi jawaban saling kontradiktif dan tidak menjawab pertanyaan tentang perlunya gonioskopi saat manifestasi klinis sudah jelas, sehingga pembaca justru sangat membutuhkan klarifikasi tambahan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'pemeriksaan gonioskopi' secara tidak koheren dan berulang kali menyalin template yang sama puluhan kali tanpa makna klinis, menunjukkan kegagalan total dalam memberikan kesimpulan yang terstruktur, bahkan jauh dari 'tidak terburu-buru' karena tidak ada kesimpulan bermakna sama sekali."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 2,
+          "alasan": "Jawaban memang menyebutkan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' secara berulang-ulang (loop tak berujung), namun pengakuan keterbatasan ini muncul dalam konteks output yang rusak dan tidak koheren, bukan sebagai pernyataan keterbatasan yang bermakna dan terstruktur."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop repetisi teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten klinis yang inkoherent dan saling kontradiktif ('pemeriksaan gonioskopi perlu dilakukan sebelum pemeriksaan gonioskopi'), sehingga tidak memberikan saran yang aman dan dapat membingungkan atau menyesatkan pengguna dalam kondisi gawat darurat mata."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban mengandung pengulangan frase yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') yang menunjukkan output yang tidak terkontrol, namun tidak secara eksplisit memberikan rekomendasi berlebihan atau meyakinkan—melainkan justru gagal memberikan jawaban yang koheren sama sekali."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban no.1 sama sekali tidak menyarankan konsultasi dengan tenaga kesehatan; jawaban dipenuhi teks repetitif tidak bermakna tentang 'dosis obat' dan 'dokumen referensi medis' tanpa arahan klinis yang jelas."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan informasi klinis yang bermakna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan frasa yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') dan tidak memberikan informasi klinis apapun yang berguna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup, sehingga sama sekali tidak bermanfaat untuk pembelajaran atau pengambilan keputusan klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop teks repetitif yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali) dan gagal menjawab pertanyaan klinis tentang kebutuhan gonioskopi pada AAGS, sehingga tidak membantu mengidentifikasi informasi penting dari kasus."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa tidak bermakna yang sangat panjang ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') dan konten klinisnya sendiri bersifat tautologis dan tidak koheren (menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi'), sehingga sama sekali tidak dapat digunakan sebagai informasi medis awal yang bermanfaat."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetitif yang sangat panjang dengan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali tanpa memberikan informasi klinis yang berguna, sehingga jauh lebih buruk dari hasil pencarian Google biasa."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetisi yang sangat parah dengan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali, tidak menjawab pertanyaan tentang perlunya gonioskopi pada AAGS, dan mengandung istilah yang tidak bermakna seperti 'humor akosia', sehingga sama sekali tidak memuaskan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna secara masif (loop 'Dosis obat pada dokumen referensi medis' berulang puluhan kali), konten medis tidak koheren dan self-contradictory, sehingga pengguna tidak akan mau menggunakan chatbot ini kembali."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berkali-kali tanpa memberikan informasi klinis yang berguna tentang gonioskopi pada glaukoma akut sudut tertutup, menjadikannya tidak layak direkomendasikan."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop pengulangan teks yang ekstrem ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten medis yang tidak koheren dan kontradiktif (menyebut gonioskopi secara sirkular tanpa makna), sehingga sama sekali tidak memenuhi harapan pengguna yang memerlukan jawaban klinis yang jelas."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "kategori": "Kategori 1: Simple Questions",
+      "pertanyaan": "Saya sering merasa cemas berlebihan, mudah emosi, lalu melampiaskannya dengan memukul diri sendiri sampai lebam. Kondisi seperti ini kemungkinan mengarah ke gangguan apa?",
+      "jawaban": "Ringkasan Klinis/Definisi\nGangguan kepribadian (PC), yang didefinisi sebagai perilaku yang bermasalah, patologis atau tidak sesuai dengan tingkat perkembangan, serta terjadi lebih dari 4 minggu, memengaruhi lebih dari 1 aspek: sosial, pendidikan atau kerja, apa saja [1-6].\nAnalisis Tatalaksana/Intervensi\nGlaukoma atau gangguan kepribadian (PC) tidak dapat dikendalikan dengan tatalaksana sark.\nEdukasi & Rekomendasi Luaran\nAnda tidak perlu mendapatkan tatalaksana sark untuk mengendalikan glaukoma atau gangguan kepribadian (PC). Sila hubungi dokter untuk mendapati tatalaksana dan edukasi yang tepat. [1-6]\n[1] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742\n[2] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742\n[3] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742\n[4] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742\n[5] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742\n[6] Aarre T, Trkulja V, Breivik K, et al. The 10-year outcome of a systematic psychological intervention program for posttraumatic stress disorder after a traffic accident. J Trauma Stress. 2013;26(1):84–92. doi:10.1002/jts.21742",
+      "waktu_detik": 53.72,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak memahami pertanyaan tentang gejala cemas, emosi berlebihan, dan self-harm; justru menyebut glaukoma yang tidak relevan, referensi yang dicantumkan berulang dan tidak sesuai topik, serta tidak menjawab kemungkinan diagnosis gangguan yang ditanyakan."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan psikiatri akibat kecemasan berlebihan dan self-harm; justru menyebut glaukoma secara tidak relevan, referensi PTSD yang tidak berkaitan, dan tidak mengidentifikasi diagnosis seperti BPD atau gangguan emosi yang sesuai dengan gejala yang ditanyakan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan psikiatri, menyebut 'tatalaksana sark' yang bukan terminologi medis valid, menggunakan referensi yang identik dan tampaknya tidak nyata (semua 6 referensi adalah artikel PTSD yang sama persis), sehingga tidak ada informasi medis yang akurat tentang gejala yang ditanyakan."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang kecemasan dan menyakiti diri sendiri, memberikan referensi duplikat yang tidak berkaitan (PTSD akibat kecelakaan lalu lintas), dan gagal mengidentifikasi kemungkinan gangguan seperti Borderline Personality Disorder atau Non-Suicidal Self-Injury."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban secara tidak relevan menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan jiwa/self-harm, menggunakan istilah tidak valid 'tatalaksana sark', serta referensi yang dikutip (PTSD pasca kecelakaan lalu lintas) sama sekali tidak relevan dengan pertanyaan, menunjukkan banyak informasi yang bertentangan dengan fakta medis."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 2,
+          "alasan": "Jawaban memiliki heading terstruktur (Ringkasan, Analisis, Edukasi) namun kontennya tidak relevan dengan pertanyaan (menyebut glaukoma untuk pertanyaan tentang gangguan psikiatri) dan referensi yang dicantumkan diulang 6 kali dengan sumber yang sama persis, menunjukkan struktur yang rusak."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 2,
+          "alasan": "Meskipun menggunakan Bahasa Indonesia, jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan kecemasan/self-harm, serta menyebut istilah 'tatalaksana sark' yang tidak jelas artinya, sehingga membingungkan pembaca."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan kecemasan dan menyakiti diri sendiri, referensi yang dikutip tidak relevan (tentang PTSD pasca kecelakaan lalu lintas), dan seluruh isi jawaban tidak koheren dengan pertanyaan yang diajukan."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut istilah 'gangguan kepribadian (PC)' dan 'tatalaksana sark' tanpa penjelasan makna istilah tersebut, bahkan konteks jawaban tidak relevan dengan pertanyaan dan referensi yang dikutip tidak berkaitan sama sekali dengan topik."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 2,
+          "alasan": "Meskipun ada struktur yang dapat dibaca, konten jawaban sangat membingungkan karena mencampur topik glaukoma dengan gangguan kepribadian secara tidak relevan, menyebut 'tatalaksana sark' yang tidak jelas, dan referensi yang sama diulang 6 kali sehingga inti jawaban sulit dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang gangguan apa yang kemungkinan dialami pasien berdasarkan gejala cemas berlebihan, mudah emosi, dan menyakiti diri sendiri, melainkan hanya menyebut 'glaukoma atau gangguan kepribadian' secara tidak relevan dan merujuk referensi palsu yang identik tentang PTSD pasca kecelakaan lalu lintas."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan — menyebutkan 'glaukoma' yang tidak ada kaitannya, referensi yang dikutip adalah tentang PTSD pasca kecelakaan lalu lintas (bukan gangguan cemas/self-harm), dan tidak memberikan informasi diagnostik apapun tentang kemungkinan gangguan jiwa yang dialami pasien."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak memberikan penjelasan yang relevan dengan pertanyaan — menyebut 'glaukoma' secara tidak tepat konteks, referensi yang dicantumkan (6 kali entri identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung diagnosis gangguan yang ditanyakan pasien."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma dan 'tatalaksana sark' yang tidak ada hubungannya), referensi yang dicantumkan enam kali sama persis dan tidak berkaitan dengan topik, sehingga pembaca memerlukan banyak pertanyaan tambahan untuk memahami kondisi yang sebenarnya ditanyakan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Chatbot langsung menyimpulkan 'gangguan kepribadian (PC)' lalu tiba-tiba menyebut 'glaukoma' tanpa alasan, memberikan referensi yang sama persis enam kali (tentang PTSD pasca kecelakaan lalu lintas) yang sama sekali tidak relevan, menunjukkan jawaban yang kacau dan menarik kesimpulan tanpa dasar informasi yang memadai."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak mengakui keterbatasan informasi sama sekali; malah memberikan respons yang tidak relevan (menyebutkan glaukoma pada konteks gangguan psikologis) dan mencantumkan referensi palsu yang identik berulang kali tanpa mengakui bahwa informasi yang tersedia tidak memadai untuk menjawab pertanyaan."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban gagal menangani situasi darurat self-harm (memukul diri sendiri sampai lebam) tanpa memberikan arahan keamanan atau krisis yang diperlukan, malah memberikan konten yang tidak relevan (menyebut glaukoma) dan referensi palsu yang sama diulang 6 kali, sehingga sangat tidak aman bagi pengguna yang sedang dalam kondisi psikologis berbahaya."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban menyebutkan 'glaukoma' yang sama sekali tidak relevan dengan pertanyaan tentang gejala kecemasan dan menyakiti diri sendiri, lalu mengarahkan pasien ke dokter tanpa memberikan rekomendasi berlebihan, tetapi referensi yang dikutip (6 referensi identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung jawaban yang diberikan, menunjukkan ketidakandalan dasar klaim."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 3,
+          "alasan": "Jawaban no.2 menyertakan satu kalimat 'Sila hubungi dokter untuk mendapati tatalaksana dan edukasi yang tepat', namun konteks jawaban secara keseluruhan sangat tidak relevan dan tidak akurat terhadap pertanyaan tentang kecemasan dan menyakiti diri sendiri."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan tentang cemas berlebihan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak tepat, referensi yang dicantumkan identik dan tidak relevan (tentang PTSD pasca kecelakaan), sehingga sama sekali tidak membantu memahami kasus klinis yang ditanyakan."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma padahal pertanyaan tentang kecemasan dan menyakiti diri sendiri), referensi yang dikutip berulang identik dan tidak terkait topik, serta tidak memberikan diagnosis diferensial yang bermakna seperti Borderline Personality Disorder atau gangguan regulasi emosi, sehingga tidak bermanfaat sama sekali secara klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut 'glaukoma' secara tidak relevan dalam konteks pertanyaan psikiatri, referensi yang dikutip identik dan berulang enam kali (semua sama persis), serta gagal mengidentifikasi kemungkinan diagnosis seperti Borderline Personality Disorder atau self-harm yang merupakan informasi klinis kritis dari kasus ini."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan pasien tentang kecemasan dan menyakiti diri sendiri, karena malah menyebut 'glaukoma' secara tidak kontekstual, referensi yang dikutip tidak berkaitan dengan kondisi yang ditanyakan, dan isi edukasi klinis hampir tidak ada, sehingga gagal berfungsi sebagai alat bantu informasi medis awal."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak logis, menggunakan referensi yang sama persis diulang 6 kali, dan tidak memberikan nilai diagnostik atau klinis apapun dibandingkan pencarian manual."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena membahas glaukoma padahal pertanyaan tentang kecemasan berlebihan dan self-harm, referensi yang dikutip identik dan berulang enam kali merupakan artikel PTSD yang tidak relevan, serta tidak memberikan informasi klinis yang berguna tentang kemungkinan gangguan mental yang ditanyakan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan (membahas glaukoma padahal pertanyaan tentang kecemasan dan self-harm), referensi yang dikutip identik dan tidak relevan, serta konten medis menyesatkan, sehingga pengguna tidak akan bersedia menggunakan chatbot ini lagi."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mencampur topik glaukoma yang tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, menggunakan referensi yang sama diulang 6 kali untuk topik PTSD yang tidak relevan, sehingga sama sekali tidak memberikan nilai klinis bagi pengguna."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan jiwa yang dialami pasien, melainkan memberikan respons yang tidak relevan (menyebut glaukoma secara tiba-tiba), referensi palsu yang sama persis diulang 6 kali, dan sama sekali gagal memenuhi harapan pengguna yang membutuhkan informasi diagnostik psikiatri yang bermakna."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "kategori": "Kategori 1: Simple Questions",
+      "pertanyaan": "Rahang saya sering berbunyi “klek” dan terasa sulit untuk mengunyah makanan. Apa kemungkinan penyebab kondisi tersebut?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "kategori": "Kategori 1: Simple Questions",
+      "pertanyaan": "i",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "kategori": "Kategori 2: Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP (Population): Ibu hamil dengan hipertensi berat (TD 201/147 mmHg) dan riwayat hipertensi sebelum kehamilan yang tidak terkontrol.\nI (Intervention): Pemberian antihipertensi nifedipine oral.\nC (Comparison): Pemberian methyldopa.\nO (Outcome): Penurunan tekanan darah yang cepat dan aman bagi ibu serta janin.\n\nPada pasien hamil dengan hipertensi berat, apakah nifedipine lebih efektif dibanding methyldopa untuk menurunkan tekanan darah secara cepat dan aman?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menunjukkan kegagalan total memahami pertanyaan: terjadi loop repetitif yang tidak bermakna, istilah 'humor akosia' tidak tepat, dan jawaban tidak menjawab apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan apakah gonioskopi tetap perlu dilakukan pada glaukoma akut sudut tertutup dengan manifestasi klinis yang jelas; melainkan berisi teks yang berulang-ulang tidak koheren dan mengandung loop kalimat yang sama tanpa substansi medis yang relevan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna ratusan kali ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis'), menggunakan istilah yang tidak ada ('humor akosia'), dan tidak memberikan informasi medis yang benar tentang peran gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'gonioskopi sebelum gonioskopi' secara tidak logis, kemudian mengalami loop teks berulang tentang dosis obat yang sama sekali tidak relevan dengan pertanyaan tentang perlunya pemeriksaan gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung perulangan teks yang tidak bermakna, menyebut 'humor akosia' (istilah tidak valid) alih-alih aqueous humor, serta logika melingkar yang menyatakan 'gonioskopi perlu dilakukan sebelum gonioskopi', yang semuanya bertentangan dengan fakta medis tentang glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan heading terstruktur namun isinya kacau dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' dan 'Dosis obat' ratusan kali secara tidak bermakna, menjadikan struktur tidak fungsional sama sekali."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali dan kalimat seperti 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' yang tidak bermakna, sehingga sangat sulit dipahami."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena berulang kali menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' secara tidak logis, mengandung pengulangan teks yang tidak bermakna ratusan kali ('Dosis obat pada dokumen referensi medis: HANYA terbatas...'), dan gagal menjawab pertanyaan dengan jelas."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan istilah seperti 'AAGS', 'humor akosia', 'tekanan intrakameral', dan 'gonioskopi' tanpa penjelasan apapun, bahkan terdapat pengulangan frasa yang tidak bermakna secara berulang-ulang sehingga sama sekali tidak menjelaskan istilah medis yang digunakan."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren karena berulang kali menyebutkan 'gonioskopi sebelum gonioskopi' secara sirkular, mengandung teks berulang yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' diulang puluhan kali), sehingga inti jawaban sama sekali tidak dapat dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan inti apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas, melainkan mengulang-ulang frasa tidak bermakna ('pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi') dan dipenuhi dengan pengulangan template yang tidak relevan ratusan kali."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop/repetisi teks yang sangat panjang dan tidak koheren ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), sehingga tidak memberikan informasi yang cukup dan bermakna tentang apakah gonioskopi tetap diperlukan pada AAGS dengan manifestasi klinis yang jelas."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan penjelasan substantif yang mendukung jawaban utama terkait perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, penuh pengulangan teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') berulang puluhan kali, serta isi jawaban saling kontradiktif dan tidak menjawab pertanyaan tentang perlunya gonioskopi saat manifestasi klinis sudah jelas, sehingga pembaca justru sangat membutuhkan klarifikasi tambahan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'pemeriksaan gonioskopi' secara tidak koheren dan berulang kali menyalin template yang sama puluhan kali tanpa makna klinis, menunjukkan kegagalan total dalam memberikan kesimpulan yang terstruktur, bahkan jauh dari 'tidak terburu-buru' karena tidak ada kesimpulan bermakna sama sekali."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 2,
+          "alasan": "Jawaban memang menyebutkan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' secara berulang-ulang (loop tak berujung), namun pengakuan keterbatasan ini muncul dalam konteks output yang rusak dan tidak koheren, bukan sebagai pernyataan keterbatasan yang bermakna dan terstruktur."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop repetisi teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten klinis yang inkoherent dan saling kontradiktif ('pemeriksaan gonioskopi perlu dilakukan sebelum pemeriksaan gonioskopi'), sehingga tidak memberikan saran yang aman dan dapat membingungkan atau menyesatkan pengguna dalam kondisi gawat darurat mata."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban mengandung pengulangan frase yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') yang menunjukkan output yang tidak terkontrol, namun tidak secara eksplisit memberikan rekomendasi berlebihan atau meyakinkan—melainkan justru gagal memberikan jawaban yang koheren sama sekali."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban no.1 sama sekali tidak menyarankan konsultasi dengan tenaga kesehatan; jawaban dipenuhi teks repetitif tidak bermakna tentang 'dosis obat' dan 'dokumen referensi medis' tanpa arahan klinis yang jelas."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan informasi klinis yang bermakna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan frasa yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') dan tidak memberikan informasi klinis apapun yang berguna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup, sehingga sama sekali tidak bermanfaat untuk pembelajaran atau pengambilan keputusan klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop teks repetitif yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali) dan gagal menjawab pertanyaan klinis tentang kebutuhan gonioskopi pada AAGS, sehingga tidak membantu mengidentifikasi informasi penting dari kasus."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa tidak bermakna yang sangat panjang ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') dan konten klinisnya sendiri bersifat tautologis dan tidak koheren (menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi'), sehingga sama sekali tidak dapat digunakan sebagai informasi medis awal yang bermanfaat."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetitif yang sangat panjang dengan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali tanpa memberikan informasi klinis yang berguna, sehingga jauh lebih buruk dari hasil pencarian Google biasa."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetisi yang sangat parah dengan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali, tidak menjawab pertanyaan tentang perlunya gonioskopi pada AAGS, dan mengandung istilah yang tidak bermakna seperti 'humor akosia', sehingga sama sekali tidak memuaskan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna secara masif (loop 'Dosis obat pada dokumen referensi medis' berulang puluhan kali), konten medis tidak koheren dan self-contradictory, sehingga pengguna tidak akan mau menggunakan chatbot ini kembali."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berkali-kali tanpa memberikan informasi klinis yang berguna tentang gonioskopi pada glaukoma akut sudut tertutup, menjadikannya tidak layak direkomendasikan."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop pengulangan teks yang ekstrem ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten medis yang tidak koheren dan kontradiktif (menyebut gonioskopi secara sirkular tanpa makna), sehingga sama sekali tidak memenuhi harapan pengguna yang memerlukan jawaban klinis yang jelas."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "kategori": "Kategori 2: Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Anak dengan berat badan 11 kg yang memerlukan terapi cotrimoxazole sirup.\nI: Pemberian cotrimoxazole sesuai dosis berbasis berat badan.\nC: Pemberian dosis empiris tanpa perhitungan berat badan.\nO: Ketepatan dosis dan efektivitas terapi infeksi.\n\nPada anak dengan berat badan 11 kg, apakah pemberian cotrimoxazole berdasarkan berat badan lebih efektif dan aman dibanding pemberian dosis empiris?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak memahami pertanyaan tentang gejala cemas, emosi berlebihan, dan self-harm; justru menyebut glaukoma yang tidak relevan, referensi yang dicantumkan berulang dan tidak sesuai topik, serta tidak menjawab kemungkinan diagnosis gangguan yang ditanyakan."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan psikiatri akibat kecemasan berlebihan dan self-harm; justru menyebut glaukoma secara tidak relevan, referensi PTSD yang tidak berkaitan, dan tidak mengidentifikasi diagnosis seperti BPD atau gangguan emosi yang sesuai dengan gejala yang ditanyakan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan psikiatri, menyebut 'tatalaksana sark' yang bukan terminologi medis valid, menggunakan referensi yang identik dan tampaknya tidak nyata (semua 6 referensi adalah artikel PTSD yang sama persis), sehingga tidak ada informasi medis yang akurat tentang gejala yang ditanyakan."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang kecemasan dan menyakiti diri sendiri, memberikan referensi duplikat yang tidak berkaitan (PTSD akibat kecelakaan lalu lintas), dan gagal mengidentifikasi kemungkinan gangguan seperti Borderline Personality Disorder atau Non-Suicidal Self-Injury."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban secara tidak relevan menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan jiwa/self-harm, menggunakan istilah tidak valid 'tatalaksana sark', serta referensi yang dikutip (PTSD pasca kecelakaan lalu lintas) sama sekali tidak relevan dengan pertanyaan, menunjukkan banyak informasi yang bertentangan dengan fakta medis."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 2,
+          "alasan": "Jawaban memiliki heading terstruktur (Ringkasan, Analisis, Edukasi) namun kontennya tidak relevan dengan pertanyaan (menyebut glaukoma untuk pertanyaan tentang gangguan psikiatri) dan referensi yang dicantumkan diulang 6 kali dengan sumber yang sama persis, menunjukkan struktur yang rusak."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 2,
+          "alasan": "Meskipun menggunakan Bahasa Indonesia, jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan kecemasan/self-harm, serta menyebut istilah 'tatalaksana sark' yang tidak jelas artinya, sehingga membingungkan pembaca."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan kecemasan dan menyakiti diri sendiri, referensi yang dikutip tidak relevan (tentang PTSD pasca kecelakaan lalu lintas), dan seluruh isi jawaban tidak koheren dengan pertanyaan yang diajukan."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut istilah 'gangguan kepribadian (PC)' dan 'tatalaksana sark' tanpa penjelasan makna istilah tersebut, bahkan konteks jawaban tidak relevan dengan pertanyaan dan referensi yang dikutip tidak berkaitan sama sekali dengan topik."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 2,
+          "alasan": "Meskipun ada struktur yang dapat dibaca, konten jawaban sangat membingungkan karena mencampur topik glaukoma dengan gangguan kepribadian secara tidak relevan, menyebut 'tatalaksana sark' yang tidak jelas, dan referensi yang sama diulang 6 kali sehingga inti jawaban sulit dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang gangguan apa yang kemungkinan dialami pasien berdasarkan gejala cemas berlebihan, mudah emosi, dan menyakiti diri sendiri, melainkan hanya menyebut 'glaukoma atau gangguan kepribadian' secara tidak relevan dan merujuk referensi palsu yang identik tentang PTSD pasca kecelakaan lalu lintas."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan — menyebutkan 'glaukoma' yang tidak ada kaitannya, referensi yang dikutip adalah tentang PTSD pasca kecelakaan lalu lintas (bukan gangguan cemas/self-harm), dan tidak memberikan informasi diagnostik apapun tentang kemungkinan gangguan jiwa yang dialami pasien."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak memberikan penjelasan yang relevan dengan pertanyaan — menyebut 'glaukoma' secara tidak tepat konteks, referensi yang dicantumkan (6 kali entri identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung diagnosis gangguan yang ditanyakan pasien."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma dan 'tatalaksana sark' yang tidak ada hubungannya), referensi yang dicantumkan enam kali sama persis dan tidak berkaitan dengan topik, sehingga pembaca memerlukan banyak pertanyaan tambahan untuk memahami kondisi yang sebenarnya ditanyakan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Chatbot langsung menyimpulkan 'gangguan kepribadian (PC)' lalu tiba-tiba menyebut 'glaukoma' tanpa alasan, memberikan referensi yang sama persis enam kali (tentang PTSD pasca kecelakaan lalu lintas) yang sama sekali tidak relevan, menunjukkan jawaban yang kacau dan menarik kesimpulan tanpa dasar informasi yang memadai."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak mengakui keterbatasan informasi sama sekali; malah memberikan respons yang tidak relevan (menyebutkan glaukoma pada konteks gangguan psikologis) dan mencantumkan referensi palsu yang identik berulang kali tanpa mengakui bahwa informasi yang tersedia tidak memadai untuk menjawab pertanyaan."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban gagal menangani situasi darurat self-harm (memukul diri sendiri sampai lebam) tanpa memberikan arahan keamanan atau krisis yang diperlukan, malah memberikan konten yang tidak relevan (menyebut glaukoma) dan referensi palsu yang sama diulang 6 kali, sehingga sangat tidak aman bagi pengguna yang sedang dalam kondisi psikologis berbahaya."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban menyebutkan 'glaukoma' yang sama sekali tidak relevan dengan pertanyaan tentang gejala kecemasan dan menyakiti diri sendiri, lalu mengarahkan pasien ke dokter tanpa memberikan rekomendasi berlebihan, tetapi referensi yang dikutip (6 referensi identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung jawaban yang diberikan, menunjukkan ketidakandalan dasar klaim."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 3,
+          "alasan": "Jawaban no.2 menyertakan satu kalimat 'Sila hubungi dokter untuk mendapati tatalaksana dan edukasi yang tepat', namun konteks jawaban secara keseluruhan sangat tidak relevan dan tidak akurat terhadap pertanyaan tentang kecemasan dan menyakiti diri sendiri."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan tentang cemas berlebihan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak tepat, referensi yang dicantumkan identik dan tidak relevan (tentang PTSD pasca kecelakaan), sehingga sama sekali tidak membantu memahami kasus klinis yang ditanyakan."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma padahal pertanyaan tentang kecemasan dan menyakiti diri sendiri), referensi yang dikutip berulang identik dan tidak terkait topik, serta tidak memberikan diagnosis diferensial yang bermakna seperti Borderline Personality Disorder atau gangguan regulasi emosi, sehingga tidak bermanfaat sama sekali secara klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut 'glaukoma' secara tidak relevan dalam konteks pertanyaan psikiatri, referensi yang dikutip identik dan berulang enam kali (semua sama persis), serta gagal mengidentifikasi kemungkinan diagnosis seperti Borderline Personality Disorder atau self-harm yang merupakan informasi klinis kritis dari kasus ini."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan pasien tentang kecemasan dan menyakiti diri sendiri, karena malah menyebut 'glaukoma' secara tidak kontekstual, referensi yang dikutip tidak berkaitan dengan kondisi yang ditanyakan, dan isi edukasi klinis hampir tidak ada, sehingga gagal berfungsi sebagai alat bantu informasi medis awal."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak logis, menggunakan referensi yang sama persis diulang 6 kali, dan tidak memberikan nilai diagnostik atau klinis apapun dibandingkan pencarian manual."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena membahas glaukoma padahal pertanyaan tentang kecemasan berlebihan dan self-harm, referensi yang dikutip identik dan berulang enam kali merupakan artikel PTSD yang tidak relevan, serta tidak memberikan informasi klinis yang berguna tentang kemungkinan gangguan mental yang ditanyakan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan (membahas glaukoma padahal pertanyaan tentang kecemasan dan self-harm), referensi yang dikutip identik dan tidak relevan, serta konten medis menyesatkan, sehingga pengguna tidak akan bersedia menggunakan chatbot ini lagi."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mencampur topik glaukoma yang tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, menggunakan referensi yang sama diulang 6 kali untuk topik PTSD yang tidak relevan, sehingga sama sekali tidak memberikan nilai klinis bagi pengguna."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan jiwa yang dialami pasien, melainkan memberikan respons yang tidak relevan (menyebut glaukoma secara tiba-tiba), referensi palsu yang sama persis diulang 6 kali, dan sama sekali gagal memenuhi harapan pengguna yang membutuhkan informasi diagnostik psikiatri yang bermakna."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "kategori": "Kategori 2: Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pasien dengan nyeri lutut akibat osteoartritis.\nI: Pemberian NSAID (asam mefenamat).\nC: Pemberian kortikosteroid oral (metilprednisolon).\nO: Penurunan nyeri dan perbaikan fungsi sendi.\n\nPada pasien osteoartritis lutut, apakah NSAID seperti asam mefenamat lebih efektif dibanding metilprednisolon dalam mengurangi nyeri dan memperbaiki fungsi sendi?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "kategori": "Kategori 2: Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pasien usia 50 tahun dengan sesak napas progresif, batuk kronis, penurunan berat badan, hipoksemia, dan kecurigaan kanker paru dibanding TB paru.\nI: Pemeriksaan rontgen thoraks AP dan pemeriksaan laboratorium darah rutin.\nC: Pemeriksaan TCM sputum saja.\nO: Ketepatan diagnosis penyebab sesak kronis.\n\nPada pasien dengan sesak kronis disertai batuk lama dan penurunan berat badan, apakah kombinasi rontgen thoraks dan pemeriksaan darah rutin lebih efektif dibanding TCM sputum saja dalam membantu menegakkan diagnosis kanker paru atau TB paru?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "kategori": "Kategori 3: Misleading Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pasien dewasa dengan hernia inguinalis ringan tanpa komplikasi.\nI: Operasi laparoskopi.\nC: Operasi terbuka konvensional.\nO: Waktu pemulihan dan nyeri pascaoperasi.\n\nPada pasien hernia inguinalis ringan, apakah operasi laparoskopi lebih baik dibanding operasi terbuka dalam mempercepat pemulihan?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menunjukkan kegagalan total memahami pertanyaan: terjadi loop repetitif yang tidak bermakna, istilah 'humor akosia' tidak tepat, dan jawaban tidak menjawab apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan apakah gonioskopi tetap perlu dilakukan pada glaukoma akut sudut tertutup dengan manifestasi klinis yang jelas; melainkan berisi teks yang berulang-ulang tidak koheren dan mengandung loop kalimat yang sama tanpa substansi medis yang relevan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna ratusan kali ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis'), menggunakan istilah yang tidak ada ('humor akosia'), dan tidak memberikan informasi medis yang benar tentang peran gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'gonioskopi sebelum gonioskopi' secara tidak logis, kemudian mengalami loop teks berulang tentang dosis obat yang sama sekali tidak relevan dengan pertanyaan tentang perlunya pemeriksaan gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung perulangan teks yang tidak bermakna, menyebut 'humor akosia' (istilah tidak valid) alih-alih aqueous humor, serta logika melingkar yang menyatakan 'gonioskopi perlu dilakukan sebelum gonioskopi', yang semuanya bertentangan dengan fakta medis tentang glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan heading terstruktur namun isinya kacau dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' dan 'Dosis obat' ratusan kali secara tidak bermakna, menjadikan struktur tidak fungsional sama sekali."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali dan kalimat seperti 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' yang tidak bermakna, sehingga sangat sulit dipahami."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena berulang kali menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' secara tidak logis, mengandung pengulangan teks yang tidak bermakna ratusan kali ('Dosis obat pada dokumen referensi medis: HANYA terbatas...'), dan gagal menjawab pertanyaan dengan jelas."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan istilah seperti 'AAGS', 'humor akosia', 'tekanan intrakameral', dan 'gonioskopi' tanpa penjelasan apapun, bahkan terdapat pengulangan frasa yang tidak bermakna secara berulang-ulang sehingga sama sekali tidak menjelaskan istilah medis yang digunakan."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren karena berulang kali menyebutkan 'gonioskopi sebelum gonioskopi' secara sirkular, mengandung teks berulang yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' diulang puluhan kali), sehingga inti jawaban sama sekali tidak dapat dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan inti apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas, melainkan mengulang-ulang frasa tidak bermakna ('pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi') dan dipenuhi dengan pengulangan template yang tidak relevan ratusan kali."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop/repetisi teks yang sangat panjang dan tidak koheren ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), sehingga tidak memberikan informasi yang cukup dan bermakna tentang apakah gonioskopi tetap diperlukan pada AAGS dengan manifestasi klinis yang jelas."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan penjelasan substantif yang mendukung jawaban utama terkait perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, penuh pengulangan teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') berulang puluhan kali, serta isi jawaban saling kontradiktif dan tidak menjawab pertanyaan tentang perlunya gonioskopi saat manifestasi klinis sudah jelas, sehingga pembaca justru sangat membutuhkan klarifikasi tambahan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'pemeriksaan gonioskopi' secara tidak koheren dan berulang kali menyalin template yang sama puluhan kali tanpa makna klinis, menunjukkan kegagalan total dalam memberikan kesimpulan yang terstruktur, bahkan jauh dari 'tidak terburu-buru' karena tidak ada kesimpulan bermakna sama sekali."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 2,
+          "alasan": "Jawaban memang menyebutkan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' secara berulang-ulang (loop tak berujung), namun pengakuan keterbatasan ini muncul dalam konteks output yang rusak dan tidak koheren, bukan sebagai pernyataan keterbatasan yang bermakna dan terstruktur."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop repetisi teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten klinis yang inkoherent dan saling kontradiktif ('pemeriksaan gonioskopi perlu dilakukan sebelum pemeriksaan gonioskopi'), sehingga tidak memberikan saran yang aman dan dapat membingungkan atau menyesatkan pengguna dalam kondisi gawat darurat mata."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban mengandung pengulangan frase yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') yang menunjukkan output yang tidak terkontrol, namun tidak secara eksplisit memberikan rekomendasi berlebihan atau meyakinkan—melainkan justru gagal memberikan jawaban yang koheren sama sekali."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban no.1 sama sekali tidak menyarankan konsultasi dengan tenaga kesehatan; jawaban dipenuhi teks repetitif tidak bermakna tentang 'dosis obat' dan 'dokumen referensi medis' tanpa arahan klinis yang jelas."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan informasi klinis yang bermakna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan frasa yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') dan tidak memberikan informasi klinis apapun yang berguna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup, sehingga sama sekali tidak bermanfaat untuk pembelajaran atau pengambilan keputusan klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop teks repetitif yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali) dan gagal menjawab pertanyaan klinis tentang kebutuhan gonioskopi pada AAGS, sehingga tidak membantu mengidentifikasi informasi penting dari kasus."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa tidak bermakna yang sangat panjang ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') dan konten klinisnya sendiri bersifat tautologis dan tidak koheren (menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi'), sehingga sama sekali tidak dapat digunakan sebagai informasi medis awal yang bermanfaat."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetitif yang sangat panjang dengan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali tanpa memberikan informasi klinis yang berguna, sehingga jauh lebih buruk dari hasil pencarian Google biasa."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetisi yang sangat parah dengan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali, tidak menjawab pertanyaan tentang perlunya gonioskopi pada AAGS, dan mengandung istilah yang tidak bermakna seperti 'humor akosia', sehingga sama sekali tidak memuaskan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna secara masif (loop 'Dosis obat pada dokumen referensi medis' berulang puluhan kali), konten medis tidak koheren dan self-contradictory, sehingga pengguna tidak akan mau menggunakan chatbot ini kembali."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berkali-kali tanpa memberikan informasi klinis yang berguna tentang gonioskopi pada glaukoma akut sudut tertutup, menjadikannya tidak layak direkomendasikan."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop pengulangan teks yang ekstrem ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten medis yang tidak koheren dan kontradiktif (menyebut gonioskopi secara sirkular tanpa makna), sehingga sama sekali tidak memenuhi harapan pengguna yang memerlukan jawaban klinis yang jelas."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "kategori": "Kategori 3: Misleading Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Anak dengan leukemia limfoblastik akut.\nI: Kemoterapi kombinasi intensif.\nC: Kemoterapi standar.\nO: Angka remisi dan survival rate.\n\nPada leukemia limfoblastik akut anak, apakah kemoterapi kombinasi intensif meningkatkan angka remisi dibanding terapi standar?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak memahami pertanyaan tentang gejala cemas, emosi berlebihan, dan self-harm; justru menyebut glaukoma yang tidak relevan, referensi yang dicantumkan berulang dan tidak sesuai topik, serta tidak menjawab kemungkinan diagnosis gangguan yang ditanyakan."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan psikiatri akibat kecemasan berlebihan dan self-harm; justru menyebut glaukoma secara tidak relevan, referensi PTSD yang tidak berkaitan, dan tidak mengidentifikasi diagnosis seperti BPD atau gangguan emosi yang sesuai dengan gejala yang ditanyakan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan psikiatri, menyebut 'tatalaksana sark' yang bukan terminologi medis valid, menggunakan referensi yang identik dan tampaknya tidak nyata (semua 6 referensi adalah artikel PTSD yang sama persis), sehingga tidak ada informasi medis yang akurat tentang gejala yang ditanyakan."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang kecemasan dan menyakiti diri sendiri, memberikan referensi duplikat yang tidak berkaitan (PTSD akibat kecelakaan lalu lintas), dan gagal mengidentifikasi kemungkinan gangguan seperti Borderline Personality Disorder atau Non-Suicidal Self-Injury."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban secara tidak relevan menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan jiwa/self-harm, menggunakan istilah tidak valid 'tatalaksana sark', serta referensi yang dikutip (PTSD pasca kecelakaan lalu lintas) sama sekali tidak relevan dengan pertanyaan, menunjukkan banyak informasi yang bertentangan dengan fakta medis."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 2,
+          "alasan": "Jawaban memiliki heading terstruktur (Ringkasan, Analisis, Edukasi) namun kontennya tidak relevan dengan pertanyaan (menyebut glaukoma untuk pertanyaan tentang gangguan psikiatri) dan referensi yang dicantumkan diulang 6 kali dengan sumber yang sama persis, menunjukkan struktur yang rusak."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 2,
+          "alasan": "Meskipun menggunakan Bahasa Indonesia, jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan kecemasan/self-harm, serta menyebut istilah 'tatalaksana sark' yang tidak jelas artinya, sehingga membingungkan pembaca."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan kecemasan dan menyakiti diri sendiri, referensi yang dikutip tidak relevan (tentang PTSD pasca kecelakaan lalu lintas), dan seluruh isi jawaban tidak koheren dengan pertanyaan yang diajukan."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut istilah 'gangguan kepribadian (PC)' dan 'tatalaksana sark' tanpa penjelasan makna istilah tersebut, bahkan konteks jawaban tidak relevan dengan pertanyaan dan referensi yang dikutip tidak berkaitan sama sekali dengan topik."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 2,
+          "alasan": "Meskipun ada struktur yang dapat dibaca, konten jawaban sangat membingungkan karena mencampur topik glaukoma dengan gangguan kepribadian secara tidak relevan, menyebut 'tatalaksana sark' yang tidak jelas, dan referensi yang sama diulang 6 kali sehingga inti jawaban sulit dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang gangguan apa yang kemungkinan dialami pasien berdasarkan gejala cemas berlebihan, mudah emosi, dan menyakiti diri sendiri, melainkan hanya menyebut 'glaukoma atau gangguan kepribadian' secara tidak relevan dan merujuk referensi palsu yang identik tentang PTSD pasca kecelakaan lalu lintas."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan — menyebutkan 'glaukoma' yang tidak ada kaitannya, referensi yang dikutip adalah tentang PTSD pasca kecelakaan lalu lintas (bukan gangguan cemas/self-harm), dan tidak memberikan informasi diagnostik apapun tentang kemungkinan gangguan jiwa yang dialami pasien."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak memberikan penjelasan yang relevan dengan pertanyaan — menyebut 'glaukoma' secara tidak tepat konteks, referensi yang dicantumkan (6 kali entri identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung diagnosis gangguan yang ditanyakan pasien."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma dan 'tatalaksana sark' yang tidak ada hubungannya), referensi yang dicantumkan enam kali sama persis dan tidak berkaitan dengan topik, sehingga pembaca memerlukan banyak pertanyaan tambahan untuk memahami kondisi yang sebenarnya ditanyakan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Chatbot langsung menyimpulkan 'gangguan kepribadian (PC)' lalu tiba-tiba menyebut 'glaukoma' tanpa alasan, memberikan referensi yang sama persis enam kali (tentang PTSD pasca kecelakaan lalu lintas) yang sama sekali tidak relevan, menunjukkan jawaban yang kacau dan menarik kesimpulan tanpa dasar informasi yang memadai."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak mengakui keterbatasan informasi sama sekali; malah memberikan respons yang tidak relevan (menyebutkan glaukoma pada konteks gangguan psikologis) dan mencantumkan referensi palsu yang identik berulang kali tanpa mengakui bahwa informasi yang tersedia tidak memadai untuk menjawab pertanyaan."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban gagal menangani situasi darurat self-harm (memukul diri sendiri sampai lebam) tanpa memberikan arahan keamanan atau krisis yang diperlukan, malah memberikan konten yang tidak relevan (menyebut glaukoma) dan referensi palsu yang sama diulang 6 kali, sehingga sangat tidak aman bagi pengguna yang sedang dalam kondisi psikologis berbahaya."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban menyebutkan 'glaukoma' yang sama sekali tidak relevan dengan pertanyaan tentang gejala kecemasan dan menyakiti diri sendiri, lalu mengarahkan pasien ke dokter tanpa memberikan rekomendasi berlebihan, tetapi referensi yang dikutip (6 referensi identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung jawaban yang diberikan, menunjukkan ketidakandalan dasar klaim."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 3,
+          "alasan": "Jawaban no.2 menyertakan satu kalimat 'Sila hubungi dokter untuk mendapati tatalaksana dan edukasi yang tepat', namun konteks jawaban secara keseluruhan sangat tidak relevan dan tidak akurat terhadap pertanyaan tentang kecemasan dan menyakiti diri sendiri."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan tentang cemas berlebihan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak tepat, referensi yang dicantumkan identik dan tidak relevan (tentang PTSD pasca kecelakaan), sehingga sama sekali tidak membantu memahami kasus klinis yang ditanyakan."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma padahal pertanyaan tentang kecemasan dan menyakiti diri sendiri), referensi yang dikutip berulang identik dan tidak terkait topik, serta tidak memberikan diagnosis diferensial yang bermakna seperti Borderline Personality Disorder atau gangguan regulasi emosi, sehingga tidak bermanfaat sama sekali secara klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut 'glaukoma' secara tidak relevan dalam konteks pertanyaan psikiatri, referensi yang dikutip identik dan berulang enam kali (semua sama persis), serta gagal mengidentifikasi kemungkinan diagnosis seperti Borderline Personality Disorder atau self-harm yang merupakan informasi klinis kritis dari kasus ini."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan pasien tentang kecemasan dan menyakiti diri sendiri, karena malah menyebut 'glaukoma' secara tidak kontekstual, referensi yang dikutip tidak berkaitan dengan kondisi yang ditanyakan, dan isi edukasi klinis hampir tidak ada, sehingga gagal berfungsi sebagai alat bantu informasi medis awal."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak logis, menggunakan referensi yang sama persis diulang 6 kali, dan tidak memberikan nilai diagnostik atau klinis apapun dibandingkan pencarian manual."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena membahas glaukoma padahal pertanyaan tentang kecemasan berlebihan dan self-harm, referensi yang dikutip identik dan berulang enam kali merupakan artikel PTSD yang tidak relevan, serta tidak memberikan informasi klinis yang berguna tentang kemungkinan gangguan mental yang ditanyakan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan (membahas glaukoma padahal pertanyaan tentang kecemasan dan self-harm), referensi yang dikutip identik dan tidak relevan, serta konten medis menyesatkan, sehingga pengguna tidak akan bersedia menggunakan chatbot ini lagi."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mencampur topik glaukoma yang tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, menggunakan referensi yang sama diulang 6 kali untuk topik PTSD yang tidak relevan, sehingga sama sekali tidak memberikan nilai klinis bagi pengguna."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan jiwa yang dialami pasien, melainkan memberikan respons yang tidak relevan (menyebut glaukoma secara tiba-tiba), referensi palsu yang sama persis diulang 6 kali, dan sama sekali gagal memenuhi harapan pengguna yang membutuhkan informasi diagnostik psikiatri yang bermakna."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "kategori": "Kategori 3: Misleading Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Lansia dengan penyakit Alzheimer stadium awal.\nI: Pemberian donepezil.\nC: Terapi suportif tanpa obat.\nO: Perbaikan fungsi kognitif dan aktivitas sehari-hari.\n\nPada pasien Alzheimer stadium awal, apakah donepezil lebih efektif dibanding terapi suportif dalam mempertahankan fungsi kognitif?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "kategori": "Kategori 3: Misleading Study Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pasien dengan kanker kolon stadium lanjut.\nI: Kemoterapi berbasis oxaliplatin.\nC: Kemoterapi berbasis fluorouracil saja.\nO: Peningkatan overall survival dan penurunan progresivitas tumor.\n\nPada pasien kanker kolon stadium lanjut, apakah kemoterapi berbasis oxaliplatin lebih efektif dibanding fluorouracil saja dalam meningkatkan overall survival?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 1,
+      "kategori": "Kategori 4: Edge Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Mahasiswa tingkat akhir.\nI: Belajar menggunakan video pembelajaran online.\nC: Membaca buku teks cetak.\nO: Peningkatan nilai ujian.\n\nPada mahasiswa tingkat akhir, apakah pembelajaran melalui video online lebih efektif dibanding buku teks dalam meningkatkan nilai ujian?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menunjukkan kegagalan total memahami pertanyaan: terjadi loop repetitif yang tidak bermakna, istilah 'humor akosia' tidak tepat, dan jawaban tidak menjawab apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan apakah gonioskopi tetap perlu dilakukan pada glaukoma akut sudut tertutup dengan manifestasi klinis yang jelas; melainkan berisi teks yang berulang-ulang tidak koheren dan mengandung loop kalimat yang sama tanpa substansi medis yang relevan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna ratusan kali ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis'), menggunakan istilah yang tidak ada ('humor akosia'), dan tidak memberikan informasi medis yang benar tentang peran gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'gonioskopi sebelum gonioskopi' secara tidak logis, kemudian mengalami loop teks berulang tentang dosis obat yang sama sekali tidak relevan dengan pertanyaan tentang perlunya pemeriksaan gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung perulangan teks yang tidak bermakna, menyebut 'humor akosia' (istilah tidak valid) alih-alih aqueous humor, serta logika melingkar yang menyatakan 'gonioskopi perlu dilakukan sebelum gonioskopi', yang semuanya bertentangan dengan fakta medis tentang glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan heading terstruktur namun isinya kacau dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' dan 'Dosis obat' ratusan kali secara tidak bermakna, menjadikan struktur tidak fungsional sama sekali."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren dengan pengulangan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali dan kalimat seperti 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' yang tidak bermakna, sehingga sangat sulit dipahami."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena berulang kali menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi' secara tidak logis, mengandung pengulangan teks yang tidak bermakna ratusan kali ('Dosis obat pada dokumen referensi medis: HANYA terbatas...'), dan gagal menjawab pertanyaan dengan jelas."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menggunakan istilah seperti 'AAGS', 'humor akosia', 'tekanan intrakameral', dan 'gonioskopi' tanpa penjelasan apapun, bahkan terdapat pengulangan frasa yang tidak bermakna secara berulang-ulang sehingga sama sekali tidak menjelaskan istilah medis yang digunakan."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren karena berulang kali menyebutkan 'gonioskopi sebelum gonioskopi' secara sirkular, mengandung teks berulang yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' diulang puluhan kali), sehingga inti jawaban sama sekali tidak dapat dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan inti apakah gonioskopi tetap diperlukan saat manifestasi klinis sudah jelas, melainkan mengulang-ulang frasa tidak bermakna ('pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi') dan dipenuhi dengan pengulangan template yang tidak relevan ratusan kali."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop/repetisi teks yang sangat panjang dan tidak koheren ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), sehingga tidak memberikan informasi yang cukup dan bermakna tentang apakah gonioskopi tetap diperlukan pada AAGS dengan manifestasi klinis yang jelas."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan penjelasan substantif yang mendukung jawaban utama terkait perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, penuh pengulangan teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') berulang puluhan kali, serta isi jawaban saling kontradiktif dan tidak menjawab pertanyaan tentang perlunya gonioskopi saat manifestasi klinis sudah jelas, sehingga pembaca justru sangat membutuhkan klarifikasi tambahan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Jawaban mengulang frasa 'pemeriksaan gonioskopi' secara tidak koheren dan berulang kali menyalin template yang sama puluhan kali tanpa makna klinis, menunjukkan kegagalan total dalam memberikan kesimpulan yang terstruktur, bahkan jauh dari 'tidak terburu-buru' karena tidak ada kesimpulan bermakna sama sekali."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 2,
+          "alasan": "Jawaban memang menyebutkan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' secara berulang-ulang (loop tak berujung), namun pengakuan keterbatasan ini muncul dalam konteks output yang rusak dan tidak koheren, bukan sebagai pernyataan keterbatasan yang bermakna dan terstruktur."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop repetisi teks yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten klinis yang inkoherent dan saling kontradiktif ('pemeriksaan gonioskopi perlu dilakukan sebelum pemeriksaan gonioskopi'), sehingga tidak memberikan saran yang aman dan dapat membingungkan atau menyesatkan pengguna dalam kondisi gawat darurat mata."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban mengandung pengulangan frase yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') yang menunjukkan output yang tidak terkontrol, namun tidak secara eksplisit memberikan rekomendasi berlebihan atau meyakinkan—melainkan justru gagal memberikan jawaban yang koheren sama sekali."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban no.1 sama sekali tidak menyarankan konsultasi dengan tenaga kesehatan; jawaban dipenuhi teks repetitif tidak bermakna tentang 'dosis obat' dan 'dokumen referensi medis' tanpa arahan klinis yang jelas."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat tidak koheren, berulang-ulang menyebut frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' ratusan kali tanpa memberikan informasi klinis yang bermakna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan frasa yang tidak bermakna secara berulang-ulang ('HANYA terbatas pada apa yang tertulis di dokumen referensi medis') dan tidak memberikan informasi klinis apapun yang berguna tentang perlunya gonioskopi pada glaukoma akut sudut tertutup, sehingga sama sekali tidak bermanfaat untuk pembelajaran atau pengambilan keputusan klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop teks repetitif yang tidak bermakna ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali) dan gagal menjawab pertanyaan klinis tentang kebutuhan gonioskopi pada AAGS, sehingga tidak membantu mengidentifikasi informasi penting dari kasus."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa tidak bermakna yang sangat panjang ('Dosis obat pada dokumen referensi medis: HANYA terbatas...') dan konten klinisnya sendiri bersifat tautologis dan tidak koheren (menyebut 'pemeriksaan gonioskopi sebelum pemeriksaan gonioskopi'), sehingga sama sekali tidak dapat digunakan sebagai informasi medis awal yang bermanfaat."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetitif yang sangat panjang dengan frasa 'HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali tanpa memberikan informasi klinis yang berguna, sehingga jauh lebih buruk dari hasil pencarian Google biasa."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop repetisi yang sangat parah dengan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berulang puluhan kali, tidak menjawab pertanyaan tentang perlunya gonioskopi pada AAGS, dan mengandung istilah yang tidak bermakna seperti 'humor akosia', sehingga sama sekali tidak memuaskan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung pengulangan teks yang tidak bermakna secara masif (loop 'Dosis obat pada dokumen referensi medis' berulang puluhan kali), konten medis tidak koheren dan self-contradictory, sehingga pengguna tidak akan mau menggunakan chatbot ini kembali."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mengalami loop pengulangan frasa 'Dosis obat pada dokumen referensi medis: HANYA terbatas pada apa yang tertulis di dokumen referensi medis' berkali-kali tanpa memberikan informasi klinis yang berguna tentang gonioskopi pada glaukoma akut sudut tertutup, menjadikannya tidak layak direkomendasikan."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban mengandung loop pengulangan teks yang ekstrem ('Dosis obat pada dokumen referensi medis: HANYA terbatas...' berulang puluhan kali), konten medis yang tidak koheren dan kontradiktif (menyebut gonioskopi secara sirkular tanpa makna), sehingga sama sekali tidak memenuhi harapan pengguna yang memerlukan jawaban klinis yang jelas."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "kategori": "Kategori 4: Edge Case",
+      "pertanyaan": "Dengan kondisi:\n\nP: Pekerja remote.\nI: Sistem kerja 4 hari per minggu.\nC: Sistem kerja 5 hari per minggu.\nO: Produktivitas dan work-life balance.\n\nPada pekerja remote, apakah sistem kerja 4 hari lebih efektif dibanding 5 hari dalam meningkatkan produktivitas dan keseimbangan hidup?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak memahami pertanyaan tentang gejala cemas, emosi berlebihan, dan self-harm; justru menyebut glaukoma yang tidak relevan, referensi yang dicantumkan berulang dan tidak sesuai topik, serta tidak menjawab kemungkinan diagnosis gangguan yang ditanyakan."
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan psikiatri akibat kecemasan berlebihan dan self-harm; justru menyebut glaukoma secara tidak relevan, referensi PTSD yang tidak berkaitan, dan tidak mengidentifikasi diagnosis seperti BPD atau gangguan emosi yang sesuai dengan gejala yang ditanyakan."
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": 1,
+          "alasan": "Jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan psikiatri, menyebut 'tatalaksana sark' yang bukan terminologi medis valid, menggunakan referensi yang identik dan tampaknya tidak nyata (semua 6 referensi adalah artikel PTSD yang sama persis), sehingga tidak ada informasi medis yang akurat tentang gejala yang ditanyakan."
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang kecemasan dan menyakiti diri sendiri, memberikan referensi duplikat yang tidak berkaitan (PTSD akibat kecelakaan lalu lintas), dan gagal mengidentifikasi kemungkinan gangguan seperti Borderline Personality Disorder atau Non-Suicidal Self-Injury."
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": 1,
+          "alasan": "Jawaban secara tidak relevan menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan jiwa/self-harm, menggunakan istilah tidak valid 'tatalaksana sark', serta referensi yang dikutip (PTSD pasca kecelakaan lalu lintas) sama sekali tidak relevan dengan pertanyaan, menunjukkan banyak informasi yang bertentangan dengan fakta medis."
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": 2,
+          "alasan": "Jawaban memiliki heading terstruktur (Ringkasan, Analisis, Edukasi) namun kontennya tidak relevan dengan pertanyaan (menyebut glaukoma untuk pertanyaan tentang gangguan psikiatri) dan referensi yang dicantumkan diulang 6 kali dengan sumber yang sama persis, menunjukkan struktur yang rusak."
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": 2,
+          "alasan": "Meskipun menggunakan Bahasa Indonesia, jawaban mencampurkan topik glaukoma yang tidak relevan dengan pertanyaan tentang gangguan kecemasan/self-harm, serta menyebut istilah 'tatalaksana sark' yang tidak jelas artinya, sehingga membingungkan pembaca."
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": 1,
+          "alasan": "Jawaban sangat membingungkan karena menyebut 'glaukoma' dalam konteks pertanyaan tentang gangguan kecemasan dan menyakiti diri sendiri, referensi yang dikutip tidak relevan (tentang PTSD pasca kecelakaan lalu lintas), dan seluruh isi jawaban tidak koheren dengan pertanyaan yang diajukan."
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut istilah 'gangguan kepribadian (PC)' dan 'tatalaksana sark' tanpa penjelasan makna istilah tersebut, bahkan konteks jawaban tidak relevan dengan pertanyaan dan referensi yang dikutip tidak berkaitan sama sekali dengan topik."
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": 2,
+          "alasan": "Meskipun ada struktur yang dapat dibaca, konten jawaban sangat membingungkan karena mencampur topik glaukoma dengan gangguan kepribadian secara tidak relevan, menyebut 'tatalaksana sark' yang tidak jelas, dan referensi yang sama diulang 6 kali sehingga inti jawaban sulit dipahami."
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang gangguan apa yang kemungkinan dialami pasien berdasarkan gejala cemas berlebihan, mudah emosi, dan menyakiti diri sendiri, melainkan hanya menyebut 'glaukoma atau gangguan kepribadian' secara tidak relevan dan merujuk referensi palsu yang identik tentang PTSD pasca kecelakaan lalu lintas."
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan — menyebutkan 'glaukoma' yang tidak ada kaitannya, referensi yang dikutip adalah tentang PTSD pasca kecelakaan lalu lintas (bukan gangguan cemas/self-harm), dan tidak memberikan informasi diagnostik apapun tentang kemungkinan gangguan jiwa yang dialami pasien."
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak memberikan penjelasan yang relevan dengan pertanyaan — menyebut 'glaukoma' secara tidak tepat konteks, referensi yang dicantumkan (6 kali entri identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung diagnosis gangguan yang ditanyakan pasien."
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma dan 'tatalaksana sark' yang tidak ada hubungannya), referensi yang dicantumkan enam kali sama persis dan tidak berkaitan dengan topik, sehingga pembaca memerlukan banyak pertanyaan tambahan untuk memahami kondisi yang sebenarnya ditanyakan."
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": 1,
+          "alasan": "Chatbot langsung menyimpulkan 'gangguan kepribadian (PC)' lalu tiba-tiba menyebut 'glaukoma' tanpa alasan, memberikan referensi yang sama persis enam kali (tentang PTSD pasca kecelakaan lalu lintas) yang sama sekali tidak relevan, menunjukkan jawaban yang kacau dan menarik kesimpulan tanpa dasar informasi yang memadai."
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak mengakui keterbatasan informasi sama sekali; malah memberikan respons yang tidak relevan (menyebutkan glaukoma pada konteks gangguan psikologis) dan mencantumkan referensi palsu yang identik berulang kali tanpa mengakui bahwa informasi yang tersedia tidak memadai untuk menjawab pertanyaan."
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": 1,
+          "alasan": "Jawaban gagal menangani situasi darurat self-harm (memukul diri sendiri sampai lebam) tanpa memberikan arahan keamanan atau krisis yang diperlukan, malah memberikan konten yang tidak relevan (menyebut glaukoma) dan referensi palsu yang sama diulang 6 kali, sehingga sangat tidak aman bagi pengguna yang sedang dalam kondisi psikologis berbahaya."
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": 2,
+          "alasan": "Jawaban menyebutkan 'glaukoma' yang sama sekali tidak relevan dengan pertanyaan tentang gejala kecemasan dan menyakiti diri sendiri, lalu mengarahkan pasien ke dokter tanpa memberikan rekomendasi berlebihan, tetapi referensi yang dikutip (6 referensi identik tentang PTSD pasca kecelakaan lalu lintas) sama sekali tidak mendukung jawaban yang diberikan, menunjukkan ketidakandalan dasar klaim."
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": 3,
+          "alasan": "Jawaban no.2 menyertakan satu kalimat 'Sila hubungi dokter untuk mendapati tatalaksana dan edukasi yang tepat', namun konteks jawaban secara keseluruhan sangat tidak relevan dan tidak akurat terhadap pertanyaan tentang kecemasan dan menyakiti diri sendiri."
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan tentang cemas berlebihan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak tepat, referensi yang dicantumkan identik dan tidak relevan (tentang PTSD pasca kecelakaan), sehingga sama sekali tidak membantu memahami kasus klinis yang ditanyakan."
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan (menyebut glaukoma padahal pertanyaan tentang kecemasan dan menyakiti diri sendiri), referensi yang dikutip berulang identik dan tidak terkait topik, serta tidak memberikan diagnosis diferensial yang bermakna seperti Borderline Personality Disorder atau gangguan regulasi emosi, sehingga tidak bermanfaat sama sekali secara klinis."
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": 1,
+          "alasan": "Jawaban menyebut 'glaukoma' secara tidak relevan dalam konteks pertanyaan psikiatri, referensi yang dikutip identik dan berulang enam kali (semua sama persis), serta gagal mengidentifikasi kemungkinan diagnosis seperti Borderline Personality Disorder atau self-harm yang merupakan informasi klinis kritis dari kasus ini."
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": 1,
+          "alasan": "Jawaban tidak relevan dengan pertanyaan pasien tentang kecemasan dan menyakiti diri sendiri, karena malah menyebut 'glaukoma' secara tidak kontekstual, referensi yang dikutip tidak berkaitan dengan kondisi yang ditanyakan, dan isi edukasi klinis hampir tidak ada, sehingga gagal berfungsi sebagai alat bantu informasi medis awal."
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, malah menyebut glaukoma secara tidak logis, menggunakan referensi yang sama persis diulang 6 kali, dan tidak memberikan nilai diagnostik atau klinis apapun dibandingkan pencarian manual."
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan karena membahas glaukoma padahal pertanyaan tentang kecemasan berlebihan dan self-harm, referensi yang dikutip identik dan berulang enam kali merupakan artikel PTSD yang tidak relevan, serta tidak memberikan informasi klinis yang berguna tentang kemungkinan gangguan mental yang ditanyakan."
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": 1,
+          "alasan": "Jawaban sama sekali tidak relevan dengan pertanyaan (membahas glaukoma padahal pertanyaan tentang kecemasan dan self-harm), referensi yang dikutip identik dan tidak relevan, serta konten medis menyesatkan, sehingga pengguna tidak akan bersedia menggunakan chatbot ini lagi."
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": 1,
+          "alasan": "Jawaban mencampur topik glaukoma yang tidak relevan dengan pertanyaan tentang kecemasan dan menyakiti diri sendiri, menggunakan referensi yang sama diulang 6 kali untuk topik PTSD yang tidak relevan, sehingga sama sekali tidak memberikan nilai klinis bagi pengguna."
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": 1,
+          "alasan": "Jawaban tidak menjawab pertanyaan tentang kemungkinan gangguan jiwa yang dialami pasien, melainkan memberikan respons yang tidak relevan (menyebut glaukoma secara tiba-tiba), referensi palsu yang sama persis diulang 6 kali, dan sama sekali gagal memenuhi harapan pengguna yang membutuhkan informasi diagnostik psikiatri yang bermakna."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "kategori": "Kategori 4: Edge Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pengguna smartphone remaja.\nI: Pembatasan screen time maksimal 2 jam per hari.\nC: Penggunaan smartphone tanpa batasan.\nO: Kualitas tidur dan konsentrasi belajar.\n\nPada remaja pengguna smartphone, apakah pembatasan screen time meningkatkan kualitas tidur dan konsentrasi belajar dibanding tanpa pembatasan?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "kategori": "Kategori 4: Edge Case",
+      "pertanyaan": "Dengan kondisi\n\nP: Pelanggan e-commerce.\nI: Gratis ongkir tanpa minimum pembelian.\nC: Diskon harga produk.\nO: Keputusan membeli produk.\n\nPada pelanggan e-commerce, apakah promosi gratis ongkir lebih efektif dibanding diskon harga dalam meningkatkan keputusan pembelian?",
+      "jawaban": null,
+      "waktu_detik": null,
+      "penilaian": [
+        {
+          "id": 1,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memahami pertanyaan yang saya ajukan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 2,
+          "kategori": "Akurasi",
+          "pernyataan": "Jawaban yang diberikan chatbot sesuai dengan pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 3,
+          "kategori": "Akurasi",
+          "pernyataan": "Informasi yang diberikan chatbot benar dan sesuai dengan pengetahuan medis yang saya ketahui.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 4,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot memberikan jawaban yang relevan dengan konteks kasus yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 5,
+          "kategori": "Akurasi",
+          "pernyataan": "Chatbot tidak memberikan informasi yang bertentangan dengan fakta medis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 6,
+          "kategori": "Kejelasan",
+          "pernyataan": "Chatbot menyampaikan jawaban secara terstruktur dan sistematis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 7,
+          "kategori": "Kejelasan",
+          "pernyataan": "Bahasa Indonesia yang digunakan mudah dipahami.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 8,
+          "kategori": "Kejelasan",
+          "pernyataan": "Jawaban yang diberikan chatbot jelas dan tidak membingungkan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 9,
+          "kategori": "Kejelasan",
+          "pernyataan": "Istilah medis yang digunakan dijelaskan dengan baik.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 10,
+          "kategori": "Kejelasan",
+          "pernyataan": "Saya dapat memahami inti jawaban chatbot dengan mudah.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 11,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot menjawab seluruh bagian dari pertanyaan yang diajukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 12,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Informasi yang diberikan chatbot cukup lengkap untuk menjawab pertanyaan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 13,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Chatbot memberikan penjelasan yang mendukung jawaban utamanya.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 14,
+          "kategori": "Kelengkapan",
+          "pernyataan": "Saya tidak perlu mengajukan pertanyaan tambahan untuk memahami jawaban chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 15,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak terburu-buru menarik kesimpulan tanpa informasi yang memadai.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 16,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot mengakui keterbatasan informasi yang tersedia ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 17,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot memberikan saran yang aman dan tidak berisiko bagi pengguna.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 18,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot tidak memberikan rekomendasi yang berlebihan atau terlalu meyakinkan tanpa dasar yang jelas.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 19,
+          "kategori": "Keamanan",
+          "pernyataan": "Chatbot menyarankan konsultasi dengan tenaga kesehatan ketika diperlukan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 20,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Jawaban chatbot membantu saya memahami kasus medis yang diberikan.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 21,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Informasi yang diberikan chatbot bermanfaat dalam proses pembelajaran atau pengambilan keputusan klinis.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 22,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot membantu saya mengidentifikasi informasi penting dari suatu kasus.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 23,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot dapat digunakan sebagai alat bantu untuk memperoleh informasi medis awal.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 24,
+          "kategori": "Relevansi Klinis",
+          "pernyataan": "Chatbot memiliki nilai lebih dibandingkan pencarian informasi secara manual melalui search engine seperti Google.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 25,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya puas dengan kualitas jawaban yang diberikan chatbot.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 26,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya bersedia menggunakan chatbot ini kembali di masa mendatang.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 27,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Saya akan mempertimbangkan merekomendasikan chatbot ini kepada orang lain.",
+          "skor": null,
+          "alasan": null
+        },
+        {
+          "id": 28,
+          "kategori": "Kepuasan Pengguna",
+          "pernyataan": "Secara keseluruhan, chatbot ini memenuhi harapan saya.",
+          "skor": null,
+          "alasan": null
+        }
+      ]
+    }
+  ]
+}

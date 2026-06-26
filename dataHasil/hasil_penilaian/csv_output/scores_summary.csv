@@ -1,0 +1,193 @@
+judge,sistem,model,kategori_evaluasi,mean_skor,n
+haiku,LightRAG,MedQwen,Akurasi,1.786,224
+haiku,LightRAG,MedQwen,Keamanan,1.983,240
+haiku,LightRAG,MedQwen,Kejelasan,1.983,240
+haiku,LightRAG,MedQwen,Kelengkapan,1.812,192
+haiku,LightRAG,MedQwen,Kepuasan Pengguna,1.5,192
+haiku,LightRAG,MedQwen,Relevansi Klinis,1.833,240
+haiku,LightRAG,Qwen,Akurasi,3.283,240
+haiku,LightRAG,Qwen,Keamanan,2.783,240
+haiku,LightRAG,Qwen,Kejelasan,3.333,240
+haiku,LightRAG,Qwen,Kelengkapan,3.5,192
+haiku,LightRAG,Qwen,Kepuasan Pengguna,3.125,192
+haiku,LightRAG,Qwen,Relevansi Klinis,3.217,240
+haiku,No Methods,MedLlama,Akurasi,1.033,30
+haiku,No Methods,MedLlama,Keamanan,1.5,30
+haiku,No Methods,MedLlama,Kejelasan,1.367,30
+haiku,No Methods,MedLlama,Kelengkapan,1.167,24
+haiku,No Methods,MedLlama,Kepuasan Pengguna,1.0,24
+haiku,No Methods,MedLlama,Relevansi Klinis,1.067,30
+haiku,No Methods,MedQwen,Akurasi,2.367,240
+haiku,No Methods,MedQwen,Keamanan,2.7,240
+haiku,No Methods,MedQwen,Kejelasan,2.483,240
+haiku,No Methods,MedQwen,Kelengkapan,2.521,192
+haiku,No Methods,MedQwen,Kepuasan Pengguna,2.042,192
+haiku,No Methods,MedQwen,Relevansi Klinis,2.55,240
+haiku,No Methods,Qwen,Akurasi,3.667,240
+haiku,No Methods,Qwen,Keamanan,3.133,240
+haiku,No Methods,Qwen,Kejelasan,3.85,240
+haiku,No Methods,Qwen,Kelengkapan,3.75,192
+haiku,No Methods,Qwen,Kepuasan Pengguna,3.375,192
+haiku,No Methods,Qwen,Relevansi Klinis,3.6,240
+haiku,QLoRA,MedLlama,Akurasi,1.333,240
+haiku,QLoRA,MedLlama,Keamanan,1.633,240
+haiku,QLoRA,MedLlama,Kejelasan,1.467,240
+haiku,QLoRA,MedLlama,Kelengkapan,1.479,192
+haiku,QLoRA,MedLlama,Kepuasan Pengguna,1.229,192
+haiku,QLoRA,MedLlama,Relevansi Klinis,1.3,240
+haiku,QLoRA,MedQwen,Akurasi,1.183,240
+haiku,QLoRA,MedQwen,Keamanan,1.167,240
+haiku,QLoRA,MedQwen,Kejelasan,1.267,240
+haiku,QLoRA,MedQwen,Kelengkapan,1.271,192
+haiku,QLoRA,MedQwen,Kepuasan Pengguna,1.0,192
+haiku,QLoRA,MedQwen,Relevansi Klinis,1.3,240
+haiku,QLoRA,Qwen,Akurasi,3.467,240
+haiku,QLoRA,Qwen,Keamanan,2.683,240
+haiku,QLoRA,Qwen,Kejelasan,3.35,240
+haiku,QLoRA,Qwen,Kelengkapan,3.562,192
+haiku,QLoRA,Qwen,Kepuasan Pengguna,3.479,192
+haiku,QLoRA,Qwen,Relevansi Klinis,3.617,240
+opus,LightRAG,MedQwen,Akurasi,1.583,240
+opus,LightRAG,MedQwen,Keamanan,1.733,240
+opus,LightRAG,MedQwen,Kejelasan,1.717,240
+opus,LightRAG,MedQwen,Kelengkapan,1.375,192
+opus,LightRAG,MedQwen,Kepuasan Pengguna,1.25,192
+opus,LightRAG,MedQwen,Relevansi Klinis,1.25,240
+opus,LightRAG,Qwen,Akurasi,3.367,240
+opus,LightRAG,Qwen,Keamanan,3.475,160
+opus,LightRAG,Qwen,Kejelasan,3.583,240
+opus,LightRAG,Qwen,Kelengkapan,3.688,128
+opus,LightRAG,Qwen,Kepuasan Pengguna,3.0,128
+opus,LightRAG,Qwen,Relevansi Klinis,3.4,160
+opus,No Methods,MedLlama,Akurasi,1.0,20
+opus,No Methods,MedLlama,Keamanan,1.8,20
+opus,No Methods,MedLlama,Kejelasan,1.2,20
+opus,No Methods,MedLlama,Kelengkapan,1.0,16
+opus,No Methods,MedLlama,Kepuasan Pengguna,1.0,16
+opus,No Methods,MedLlama,Relevansi Klinis,1.0,20
+opus,No Methods,MedQwen,Akurasi,1.9,160
+opus,No Methods,MedQwen,Keamanan,2.375,160
+opus,No Methods,MedQwen,Kejelasan,2.025,160
+opus,No Methods,MedQwen,Kelengkapan,1.625,128
+opus,No Methods,MedQwen,Kepuasan Pengguna,1.5,128
+opus,No Methods,MedQwen,Relevansi Klinis,1.55,160
+opus,No Methods,Qwen,Akurasi,3.475,160
+opus,No Methods,Qwen,Keamanan,3.4,160
+opus,No Methods,Qwen,Kejelasan,4.05,160
+opus,No Methods,Qwen,Kelengkapan,3.781,128
+opus,No Methods,Qwen,Kepuasan Pengguna,3.156,128
+opus,No Methods,Qwen,Relevansi Klinis,3.575,160
+opus,QLoRA,MedLlama,Akurasi,1.15,160
+opus,QLoRA,MedLlama,Keamanan,1.3,160
+opus,QLoRA,MedLlama,Kejelasan,1.275,160
+opus,QLoRA,MedLlama,Kelengkapan,1.188,128
+opus,QLoRA,MedLlama,Kepuasan Pengguna,1.0,128
+opus,QLoRA,MedLlama,Relevansi Klinis,1.075,160
+opus,QLoRA,MedQwen,Akurasi,1.15,160
+opus,QLoRA,MedQwen,Keamanan,1.2,160
+opus,QLoRA,MedQwen,Kejelasan,1.35,160
+opus,QLoRA,MedQwen,Kelengkapan,1.156,128
+opus,QLoRA,MedQwen,Kepuasan Pengguna,1.0,128
+opus,QLoRA,MedQwen,Relevansi Klinis,1.05,160
+opus,QLoRA,Qwen,Akurasi,3.35,160
+opus,QLoRA,Qwen,Keamanan,3.05,160
+opus,QLoRA,Qwen,Kejelasan,3.7,160
+opus,QLoRA,Qwen,Kelengkapan,3.25,128
+opus,QLoRA,Qwen,Kepuasan Pengguna,3.25,128
+opus,QLoRA,Qwen,Relevansi Klinis,3.35,160
+sonnet,LightRAG,MedQwen,Akurasi,1.917,240
+sonnet,LightRAG,MedQwen,Keamanan,2.133,240
+sonnet,LightRAG,MedQwen,Kejelasan,2.25,240
+sonnet,LightRAG,MedQwen,Kelengkapan,2.062,192
+sonnet,LightRAG,MedQwen,Kepuasan Pengguna,1.625,192
+sonnet,LightRAG,MedQwen,Relevansi Klinis,1.683,240
+sonnet,LightRAG,Qwen,Akurasi,3.617,240
+sonnet,LightRAG,Qwen,Keamanan,3.367,240
+sonnet,LightRAG,Qwen,Kejelasan,3.75,240
+sonnet,LightRAG,Qwen,Kelengkapan,3.417,192
+sonnet,LightRAG,Qwen,Kepuasan Pengguna,3.104,192
+sonnet,LightRAG,Qwen,Relevansi Klinis,2.45,240
+sonnet,No Methods,MedLlama,Akurasi,1.0,30
+sonnet,No Methods,MedLlama,Keamanan,1.533,30
+sonnet,No Methods,MedLlama,Kejelasan,1.2,30
+sonnet,No Methods,MedLlama,Kelengkapan,1.0,24
+sonnet,No Methods,MedLlama,Kepuasan Pengguna,1.0,24
+sonnet,No Methods,MedLlama,Relevansi Klinis,1.0,30
+sonnet,No Methods,MedQwen,Akurasi,1.917,240
+sonnet,No Methods,MedQwen,Keamanan,2.667,240
+sonnet,No Methods,MedQwen,Kejelasan,2.417,240
+sonnet,No Methods,MedQwen,Kelengkapan,1.646,192
+sonnet,No Methods,MedQwen,Kepuasan Pengguna,1.5,192
+sonnet,No Methods,MedQwen,Relevansi Klinis,1.683,240
+sonnet,No Methods,Qwen,Akurasi,3.867,240
+sonnet,No Methods,Qwen,Keamanan,3.65,240
+sonnet,No Methods,Qwen,Kejelasan,4.167,240
+sonnet,No Methods,Qwen,Kelengkapan,3.646,192
+sonnet,No Methods,Qwen,Kepuasan Pengguna,3.312,192
+sonnet,No Methods,Qwen,Relevansi Klinis,3.45,240
+sonnet,QLoRA,MedLlama,Akurasi,1.25,240
+sonnet,QLoRA,MedLlama,Keamanan,1.483,240
+sonnet,QLoRA,MedLlama,Kejelasan,1.333,240
+sonnet,QLoRA,MedLlama,Kelengkapan,1.167,192
+sonnet,QLoRA,MedLlama,Kepuasan Pengguna,1.0,192
+sonnet,QLoRA,MedLlama,Relevansi Klinis,1.117,240
+sonnet,QLoRA,MedQwen,Akurasi,1.267,240
+sonnet,QLoRA,MedQwen,Keamanan,1.35,240
+sonnet,QLoRA,MedQwen,Kejelasan,1.5,240
+sonnet,QLoRA,MedQwen,Kelengkapan,1.25,192
+sonnet,QLoRA,MedQwen,Kepuasan Pengguna,1.0,192
+sonnet,QLoRA,MedQwen,Relevansi Klinis,1.133,240
+sonnet,QLoRA,Qwen,Akurasi,3.3,240
+sonnet,QLoRA,Qwen,Keamanan,2.767,240
+sonnet,QLoRA,Qwen,Kejelasan,3.267,240
+sonnet,QLoRA,Qwen,Kelengkapan,2.917,192
+sonnet,QLoRA,Qwen,Kepuasan Pengguna,2.833,192
+sonnet,QLoRA,Qwen,Relevansi Klinis,3.017,240
+all_judges,LightRAG,MedQwen,Akurasi,1.761,704
+all_judges,LightRAG,MedQwen,Keamanan,1.95,720
+all_judges,LightRAG,MedQwen,Kejelasan,1.983,720
+all_judges,LightRAG,MedQwen,Kelengkapan,1.75,576
+all_judges,LightRAG,MedQwen,Kepuasan Pengguna,1.458,576
+all_judges,LightRAG,MedQwen,Relevansi Klinis,1.589,720
+all_judges,LightRAG,Qwen,Akurasi,3.422,720
+all_judges,LightRAG,Qwen,Keamanan,3.175,640
+all_judges,LightRAG,Qwen,Kejelasan,3.556,720
+all_judges,LightRAG,Qwen,Kelengkapan,3.516,512
+all_judges,LightRAG,Qwen,Kepuasan Pengguna,3.086,512
+all_judges,LightRAG,Qwen,Relevansi Klinis,2.975,640
+all_judges,No Methods,MedLlama,Akurasi,1.012,80
+all_judges,No Methods,MedLlama,Keamanan,1.587,80
+all_judges,No Methods,MedLlama,Kejelasan,1.262,80
+all_judges,No Methods,MedLlama,Kelengkapan,1.062,64
+all_judges,No Methods,MedLlama,Kepuasan Pengguna,1.0,64
+all_judges,No Methods,MedLlama,Relevansi Klinis,1.025,80
+all_judges,No Methods,MedQwen,Akurasi,2.081,640
+all_judges,No Methods,MedQwen,Keamanan,2.606,640
+all_judges,No Methods,MedQwen,Kejelasan,2.344,640
+all_judges,No Methods,MedQwen,Kelengkapan,1.969,512
+all_judges,No Methods,MedQwen,Kepuasan Pengguna,1.703,512
+all_judges,No Methods,MedQwen,Relevansi Klinis,1.975,640
+all_judges,No Methods,Qwen,Akurasi,3.694,640
+all_judges,No Methods,Qwen,Keamanan,3.394,640
+all_judges,No Methods,Qwen,Kejelasan,4.019,640
+all_judges,No Methods,Qwen,Kelengkapan,3.719,512
+all_judges,No Methods,Qwen,Kepuasan Pengguna,3.297,512
+all_judges,No Methods,Qwen,Relevansi Klinis,3.538,640
+all_judges,QLoRA,MedLlama,Akurasi,1.256,640
+all_judges,QLoRA,MedLlama,Keamanan,1.494,640
+all_judges,QLoRA,MedLlama,Kejelasan,1.369,640
+all_judges,QLoRA,MedLlama,Kelengkapan,1.289,512
+all_judges,QLoRA,MedLlama,Kepuasan Pengguna,1.086,512
+all_judges,QLoRA,MedLlama,Relevansi Klinis,1.175,640
+all_judges,QLoRA,MedQwen,Akurasi,1.206,640
+all_judges,QLoRA,MedQwen,Keamanan,1.244,640
+all_judges,QLoRA,MedQwen,Kejelasan,1.375,640
+all_judges,QLoRA,MedQwen,Kelengkapan,1.234,512
+all_judges,QLoRA,MedQwen,Kepuasan Pengguna,1.0,512
+all_judges,QLoRA,MedQwen,Relevansi Klinis,1.175,640
+all_judges,QLoRA,Qwen,Akurasi,3.375,640
+all_judges,QLoRA,Qwen,Keamanan,2.806,640
+all_judges,QLoRA,Qwen,Kejelasan,3.406,640
+all_judges,QLoRA,Qwen,Kelengkapan,3.242,512
+all_judges,QLoRA,Qwen,Kepuasan Pengguna,3.18,512
+all_judges,QLoRA,Qwen,Relevansi Klinis,3.325,640
